@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Workbook</string>
+    <string name="notification_channel_name">Task Reminders</string>
+    <string name="notification_channel_desc">Local reminders for upcoming and due Workbook tasks</string>
+</resources>
